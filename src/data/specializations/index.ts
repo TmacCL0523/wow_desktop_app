@@ -1,0 +1,13 @@
+export { deathknightSpecializations } from './deathknight';
+export { demonhunterSpecializations } from './demonhunter';
+export { druidSpecializations } from './druid';
+export { evokerSpecializations } from './evoker';
+export { hunterSpecializations } from './hunter';
+export { mageSpecializations } from './mage';
+export { monkSpecializations } from './monk';
+export { paladinSpecializations } from './paladin';
+export { priestSpecializations } from './priest';
+export { rogueSpecializations } from './rogue';
+export { shamanSpecializations } from './shaman';
+export { warlockSpecializations } from './warlock';
+export { warriorSpecializations } from './warrior';

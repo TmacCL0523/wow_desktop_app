@@ -1,0 +1,437 @@
+/* 全局样式 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: var(--bg-page);
+  color: var(--text-primary);
+}
+
+/* 魔兽世界主题变量 - 深紫蓝主色调配合金色点缀 */
+:root {
+  /* 主色调 - 深紫蓝色 */
+  --primary-color: #1a1a2e;
+  --primary-light: #16213e;
+  --primary-dark: #0f0f1a;
+  --primary-border: #2d2d44;
+  
+  /* 辅助色 - 魔兽金色 */
+  --accent-gold: #c9a227;
+  --accent-gold-light: #e5c158;
+  --accent-gold-dark: #a68721;
+  --accent-yellow: #ffd700;
+  --accent-red: #8b0000;
+  
+  /* 状态色 */
+  --success-color: #228b22;
+  --warning-color: #c9a227;
+  --danger-color: #8b0000;
+  
+  /* 文字颜色 */
+  --text-primary: #e8e8e8;
+  --text-secondary: #b8b8c8;
+  --text-muted: #8a8a9a;
+  --text-placeholder: #6a6a7a;
+  
+  /* 边框颜色 */
+  --border-base: #2d2d44;
+  --border-light: #3d3d54;
+  --border-dark: #1f1f32;
+  
+  /* 背景色 */
+  --bg-page: #0f0f1a;
+  --bg-card: #1a1a2e;
+  --bg-panel: #16213e;
+  --bg-overlay: rgba(0, 0, 0, 0.7);
+  
+  /* 阴影效果 */
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.3), 0 1px 2px rgba(0,0,0,0.2);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.35), 0 2px 4px rgba(0,0,0,0.25);
+  --shadow-lg: 0 8px 24px rgba(0,0,0,0.4), 0 4px 8px rgba(0,0,0,0.3);
+  --shadow-inset: 0 1px 2px rgba(0,0,0,0.2) inset;
+  
+  /* 间距 */
+  --spacing-xs: 8px;
+  --spacing-sm: 12px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  
+  /* 圆角 */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  
+  /* 过渡 */
+  --transition-fast: 0.15s ease;
+  --transition-base: 0.2s ease;
+  --transition-slow: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* 魔兽世界经典深色主题 */
+[data-theme="dark"] {
+  --primary-color: #0d0d1a;
+  --primary-light: #1a1a2e;
+  --primary-dark: #080810;
+  --primary-border: #252540;
+  
+  --accent-gold: #d4af37;
+  --accent-gold-light: #f0d75e;
+  --accent-gold-dark: #b8942e;
+  --accent-yellow: #ffdf00;
+  --accent-red: #a50000;
+  
+  --text-primary: #f0f0f5;
+  --text-secondary: #c0c0d0;
+  --text-muted: #9090a0;
+  --text-placeholder: #606070;
+  
+  --border-base: #252540;
+  --border-light: #353550;
+  --border-dark: #1a1a30;
+  
+  --bg-page: #080810;
+  --bg-card: #0d0d1a;
+  --bg-panel: #121228;
+  --bg-overlay: rgba(0, 0, 0, 0.85);
+  
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.4), 0 1px 2px rgba(0,0,0,0.3);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.45), 0 2px 4px rgba(0,0,0,0.35);
+  --shadow-lg: 0 8px 24px rgba(0,0,0,0.5), 0 4px 8px rgba(0,0,0,0.4);
+  --shadow-inset: 0 1px 2px rgba(0,0,0,0.3) inset;
+}
+
+/* 滚动条样式 */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-panel);
+  border-radius: var(--radius-md);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #c9a227 0%, #a68721 100%);
+  border-radius: var(--radius-md);
+  border: 2px solid var(--bg-panel);
+  box-shadow: 0 1px 2px rgba(0,0,0,0.3) inset;
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #d4af37 0%, #b8942e 100%);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #e5c158 0%, #c9a227 100%);
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #f0d75e 0%, #d4af37 100%);
+}
+
+/* 玻璃拟态卡片 */
+.glass-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  padding: var(--spacing-lg);
+  position: relative;
+  transition: all var(--transition-base);
+}
+
+.glass-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, rgba(201,162,39,0.4), transparent);
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+}
+
+.glass-card:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-1px);
+}
+
+/* 按钮基础样式 */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 24px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all var(--transition-base);
+  border: none;
+  outline: none;
+}
+
+.btn svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* 主按钮 - 魔兽世界风格 */
+.btn-primary {
+  background: linear-gradient(180deg, #1e3a5f 0%, #16213e 50%, #0f1628 100%);
+  border: 1px solid #2d4a6f;
+  color: #c9a227;
+  box-shadow: 
+    0 1px 0 rgba(201,162,39,0.2) inset,
+    0 2px 4px rgba(0,0,0,0.4),
+    0 4px 8px rgba(0,0,0,0.3);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(180deg, #254a75 0%, #1e3a5f 50%, #16213e 100%);
+  box-shadow: 
+    0 1px 0 rgba(201,162,39,0.3) inset,
+    0 2px 6px rgba(0,0,0,0.5),
+    0 4px 12px rgba(0,0,0,0.35);
+}
+
+.btn-primary:active {
+  box-shadow: 
+    0 1px 0 rgba(0,0,0,0.4) inset,
+    0 1px 2px rgba(0,0,0,0.3);
+  transform: translateY(1px);
+}
+
+/* 金色按钮 - 魔兽世界风格 */
+.btn-gold {
+  background: linear-gradient(180deg, var(--accent-gold-light) 0%, var(--accent-gold) 50%, var(--accent-gold-dark) 100%);
+  border: 1px solid #8b7323;
+  color: #1a1a2e;
+  font-weight: 700;
+  box-shadow: 
+    0 1px 0 rgba(255,255,255,0.5) inset,
+    0 2px 4px rgba(0,0,0,0.4),
+    0 4px 8px rgba(0,0,0,0.3);
+}
+
+.btn-gold:hover {
+  background: linear-gradient(180deg, #f0d75e 0%, #d4af37 50%, #c9a227 100%);
+  box-shadow: 
+    0 1px 0 rgba(255,255,255,0.6) inset,
+    0 2px 6px rgba(0,0,0,0.5),
+    0 4px 12px rgba(0,0,0,0.35);
+}
+
+.btn-gold:active {
+  box-shadow: 
+    0 1px 0 rgba(0,0,0,0.3) inset,
+    0 1px 2px rgba(0,0,0,0.3);
+  transform: translateY(1px);
+}
+
+/* 次要按钮 */
+.btn-secondary {
+  background: linear-gradient(180deg, #252540 0%, #1a1a2e 100%);
+  border: 1px solid var(--border-base);
+  color: var(--text-primary);
+  box-shadow: 
+    0 1px 0 rgba(255,255,255,0.1) inset,
+    0 1px 3px rgba(0,0,0,0.3);
+}
+
+[data-theme="dark"] .btn-secondary {
+  background: linear-gradient(180deg, #1a1a30 0%, #0d0d1a 100%);
+  border-color: var(--border-base);
+}
+
+.btn-secondary:hover {
+  background: linear-gradient(180deg, #2d2d4a 0%, #252540 100%);
+  border-color: var(--accent-gold);
+}
+
+[data-theme="dark"] .btn-secondary:hover {
+  background: linear-gradient(180deg, #252540 0%, #1a1a30 100%);
+}
+
+.btn-secondary:active {
+  box-shadow: 
+    0 1px 0 rgba(0,0,0,0.3) inset,
+    0 1px 2px rgba(0,0,0,0.2);
+  transform: translateY(1px);
+}
+
+/* 危险按钮 - 魔兽世界红色 */
+.btn-danger {
+  background: linear-gradient(180deg, #9a0000 0%, #8b0000 50%, #6b0000 100%);
+  border: 1px solid #5b0000;
+  color: #f0d75e;
+  box-shadow: 
+    0 1px 0 rgba(255,255,255,0.2) inset,
+    0 2px 4px rgba(0,0,0,0.4),
+    0 4px 8px rgba(0,0,0,0.3);
+}
+
+.btn-danger:hover {
+  background: linear-gradient(180deg, #a50000 0%, #9a0000 50%, #8b0000 100%);
+}
+
+.btn-danger:active {
+  box-shadow: 
+    0 1px 0 rgba(0,0,0,0.4) inset,
+    0 1px 2px rgba(0,0,0,0.3);
+  transform: translateY(1px);
+}
+
+/* 输入框样式 */
+.input {
+  background: linear-gradient(180deg, var(--bg-panel) 0%, var(--bg-card) 100%);
+  border: 1px solid var(--border-base);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-inset);
+  padding: 10px 12px;
+  font-size: 14px;
+  color: var(--text-primary);
+  transition: all var(--transition-base);
+  outline: none;
+}
+
+.input::placeholder {
+  color: var(--text-placeholder);
+}
+
+.input:focus {
+  border-color: var(--accent-gold);
+  box-shadow: 
+    0 0 0 2px rgba(201,162,39,0.2),
+    var(--shadow-inset);
+}
+
+/* 开关组件 */
+.switch {
+  position: relative;
+  width: 52px;
+  height: 28px;
+  background: linear-gradient(180deg, #2d2d44 0%, #1f1f32 100%);
+  border-radius: 14px;
+  border: 1px solid #3d3d54;
+  box-shadow: 
+    0 1px 3px rgba(0,0,0,0.4) inset,
+    0 1px 0 rgba(255,255,255,0.1);
+  cursor: pointer;
+  transition: all var(--transition-base);
+}
+
+[data-theme="dark"] .switch {
+  background: linear-gradient(180deg, #252540 0%, #1a1a30 100%);
+  border-color: #2d2d44;
+}
+
+.switch::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 22px;
+  height: 22px;
+  background: linear-gradient(180deg, #4a4a6a 0%, #3a3a5a 100%);
+  border-radius: 50%;
+  border: 1px solid #5a5a7a;
+  box-shadow: 
+    0 1px 2px rgba(0,0,0,0.4),
+    0 1px 0 rgba(255,255,255,0.1);
+  transition: all var(--transition-base);
+}
+
+[data-theme="dark"] .switch::after {
+  background: linear-gradient(180deg, #3a3a5a 0%, #2a2a4a 100%);
+  border-color: #4a4a6a;
+}
+
+.switch.active {
+  background: linear-gradient(180deg, #c9a227 0%, #a68721 100%);
+  border-color: #8b7323;
+}
+
+.switch.active::after {
+  left: 26px;
+  background: linear-gradient(180deg, #f0d75e 0%, #d4af37 100%);
+  border-color: #c9a227;
+}
+
+/* 发光卡片 */
+.glow-card {
+  position: relative;
+}
+
+.glow-card::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -25%;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(201,162,39,0.1) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+/* 网格背景 */
+.grid-bg {
+  background-image: 
+    linear-gradient(rgba(201,162,39,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(201,162,39,0.03) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* 动画 */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.3s ease;
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+.hover-lift {
+  transition: all var(--transition-base);
+}
+
+.hover-lift:hover {
+  transform: translateY(-4px);
+}
+
+/* 渐变文字 */
+.gradient-text {
+  background: linear-gradient(135deg, #1e3a5f, #2d4a75);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* 金色渐变文字 - 魔兽世界风格 */
+.gold-gradient-text {
+  background: linear-gradient(135deg, #f0d75e, #d4af37, #c9a227);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}

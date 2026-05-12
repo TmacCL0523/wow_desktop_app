@@ -1,0 +1,251 @@
+{
+    "classes": [
+        {
+            "name": "死亡骑士",
+            "specs": [
+                {
+                    "name": "鲜血",
+                    "image": "classes-death-knight-blood.jpg"
+                },
+                {
+                    "name": "冰霜",
+                    "image": "classes-death-knight-frost.jpg"
+                },
+                {
+                    "name": "邪恶",
+                    "image": "classes-death-knight-unholy.jpg"
+                }
+            ],
+            "image": "class_deathknight",
+            "image2": "icon-deathknight"
+        },
+        {
+            "name": "恶魔猎手",
+            "specs": [
+                {
+                    "name": "吞噬者",
+                    "image": "classes-demon-hunter-devourer.jpg"
+                },
+                {
+                    "name": "浩劫",
+                    "image": "classes-demon-hunter-havoc.jpg"
+                },
+                {
+                    "name": "复仇",
+                    "image": "classes-demon-hunter-vengeance.jpg"
+                }
+            ],
+            "image": "class_demonhunter",
+            "image2": "icon-demonhunter"
+        },
+        {
+            "name": "德鲁伊",
+            "specs": [
+                {
+                    "name": "平衡",
+                    "image": "classes-druid-balance.jpg"
+                },
+                {
+                    "name": "野性",
+                    "image": "classes-druid-feral.jpg"
+                },
+                {
+                    "name": "守护",
+                    "image": "classes-druid-guardian.jpg"
+                },
+                {
+                    "name": "恢复",
+                    "image": "classes-druid-restoration.jpg"
+                }
+            ],
+            "image": "class_druid",
+            "image2": "icon-druid"
+        },
+        {
+            "name": "唤魔师",
+            "specs": [
+                {
+                    "name": "增幅",
+                    "image": "classes-evoker-augmentation.jpg"
+                },
+                {
+                    "name": "毁灭",
+                    "image": "classes-evoker-devastation.jpg"
+                }
+            ],
+            "image": "class_evoker",
+            "image2": "icon-evoker"
+        },
+        {
+            "name": "猎人",
+            "specs": [
+                {
+                    "name": "兽王",
+                    "image": "classes-hunter-beast-mastery.jpg"
+                },
+                {
+                    "name": "射击",
+                    "image": "classes-hunter-marksmanship.jpg"
+                },
+                {
+                    "name": "生存",
+                    "image": "classes-hunter-survival.jpg"
+                }
+            ],
+            "image": "class_hunter",
+            "image2": "icon-hunter"
+        },
+        {
+            "name": "法师",
+            "specs": [
+                {
+                    "name": "奥术",
+                    "image": "classes-mage-arcane.jpg"
+                },
+                {
+                    "name": "火焰",
+                    "image": "classes-mage-fire.jpg"
+                },
+                {
+                    "name": "冰霜",
+                    "image": "classes-mage-frost.jpg"
+                }
+            ],
+            "image": "class_mage",
+            "image2": "icon-mage"
+        },
+        {
+            "name": "武僧",
+            "specs": [
+                {
+                    "name": "酒仙",
+                    "image": "classes-monk-brewmaster.jpg"
+                },
+                {
+                    "name": "织雾",
+                    "image": "classes-monk-mistweaver.jpg"
+                },
+                {
+                    "name": "踏风",
+                    "image": "classes-monk-windwalker.jpg"
+                }
+            ],
+            "image": "class_monk",
+            "image2": "icon-monk"
+        },
+        {
+            "name": "圣骑士",
+            "specs": [
+                {
+                    "name": "神圣",
+                    "image": "classes-paladin-holy.jpg"
+                },
+                {
+                    "name": "防护",
+                    "image": "classes-paladin-protection.jpg"
+                },
+                {
+                    "name": "惩戒",
+                    "image": "classes-paladin-retribution.jpg"
+                }
+            ],
+            "image": "class_paladin",
+            "image2": "icon-paladin"
+        },
+        {
+            "name": "牧师",
+            "specs": [
+                {
+                    "name": "戒律",
+                    "image": "classes-priest-discipline.jpg"
+                },
+                {
+                    "name": "神圣",
+                    "image": "classes-priest-holy.jpg"
+                },
+                {
+                    "name": "暗影",
+                    "image": "classes-priest-shadow.jpg"
+                }
+            ],
+            "image": "class_priest",
+            "image2": "icon-priest"
+        },
+        {
+            "name": "潜行者",
+            "specs": [
+                {
+                    "name": "刺杀",
+                    "image": "classes-rogue-assassination.jpg"
+                },
+                {
+                    "name": "狂徒",
+                    "image": "classes-rogue-outlaw.jpg"
+                },
+                {
+                    "name": "敏锐",
+                    "image": "classes-rogue-subtlety.jpg"
+                }
+            ],
+            "image": "class_rogue",
+            "image2": "icon-rogue"
+        },
+        {
+            "name": "萨满祭司",
+            "specs": [
+                {
+                    "name": "元素",
+                    "image": "classes-shaman-elemental.jpg"
+                },
+                {
+                    "name": "增强",
+                    "image": "classes-shaman-enhancement.jpg"
+                },
+                {
+                    "name": "恢复",
+                    "image": "classes-shaman-restoration.jpg"
+                }
+            ],
+            "image": "class_shaman",
+            "image2": "icon-shaman"
+        },
+        {
+            "name": "术士",
+            "specs": [
+                {
+                    "name": "痛苦",
+                    "image": "classes-warlock-affliction.jpg"
+                },
+                {
+                    "name": "恶魔学识",
+                    "image": "classes-warlock-demonology.jpg"
+                },
+                {
+                    "name": "毁灭",
+                    "image": "classes-warlock-destruction.jpg"
+                }
+            ],
+            "image": "class_warlock",
+            "image2": "icon-warlock"
+        },
+        {
+            "name": "战士",
+            "specs": [
+                {
+                    "name": "武器",
+                    "image": "classes-warrior-arms.jpg"
+                },
+                {
+                    "name": "狂怒",
+                    "image": "classes-warrior-fury.jpg"
+                },
+                {
+                    "name": "防护",
+                    "image": "classes-warrior-protection.jpg"
+                }
+            ],
+            "image": "class_warrior",
+            "image2": "icon-warrior"
+        }
+    ]
+}
